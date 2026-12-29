@@ -4,6 +4,8 @@ Tank2025 is a **JavaFX-based 2D tank battle game** where the player controls a t
 
 The game includes enemy AI, shooting mechanics, score tracking, player lives, explosion effects, and a start/pause system.
 
+<p align="center"><img src="docs/gameplay.gif" width="594" alt="Tank2025 gameplay: the yellow player tank fighting white enemy tanks"></p>
+
 ---
 
 ## 🎮 Gameplay
