@@ -78,21 +78,31 @@ The game uses a **grid-based tile system**.
 
 ## 🚀 How to Run
 
-1. Clone the repository
+### From the command line
+
+You need **JDK 17 or newer** and the **JavaFX 21 SDK**. JavaFX is not part of the JDK, so download the SDK for your platform from [gluonhq.com/products/javafx](https://gluonhq.com/products/javafx/) and unzip it.
 
 ```bash
-git clone https://github.com/ikranarin/tank2025.git
+git clone https://github.com/ikranarin/Tank2025.git
+cd Tank2025
+
+# Path to the "lib" folder of the JavaFX SDK you unzipped
+export PATH_TO_FX=/path/to/javafx-sdk-21.0.5/lib
+
+# Compile
+javac --module-path "$PATH_TO_FX" --add-modules javafx.controls -encoding UTF-8 -d out src/Main.java
+
+# Run
+java --module-path "$PATH_TO_FX" --add-modules javafx.controls -cp out:src Main
 ```
 
-2. Open the project in an IDE such as **IntelliJ IDEA** or **Eclipse**
+`src` has to be on the classpath because the images and the font are loaded from there. On Windows, use `;` instead of `:` in the classpath (`-cp "out;src"`).
 
-3. Make sure **JavaFX is properly configured**
+These steps were tested on Linux with JDK 21 and JavaFX 21.0.5.
 
-4. Run:
+### From an IDE
 
-```
-Main.java
-```
+Open the project in **IntelliJ IDEA** or **Eclipse**, mark `src` as the source folder, add the JavaFX SDK as a library, put `--module-path /path/to/javafx-sdk/lib --add-modules javafx.controls` in the VM options, and run `Main.java`.
 
 ---
 
